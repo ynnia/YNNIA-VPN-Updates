@@ -1,0 +1,8 @@
+{
+ "version": "1.0",
+ "file": "YNNIA-VPN-Setup-1.0.exe",
+ "size": 19139797,
+ "sha256": "c8cc83b6c61e6502db19856255b45b0ea27f762bdf5609de6e64bdcbd9846fb9",
+ "notes": "أول نسخة للكمبيوتر، بكل ميزات نسخة الموبايل\nنافذة صغيرة دايماً قدّامك، وأيقونة جنب الساعة، واختصار Ctrl+Alt+V\nقفل كامل: ولا بايت بيطلع بلا VPN\nالشبكة المحلية بتضل شغّالة: الطابعات والـ PLC والـ HMI",
+ "sig": "t1+277QFuK3Ns11Zq3Fl181m9v+IiGn8VE6wLwmQ5H+9mLeu46MKmbSIgphMpW5z7YamzBPP4qcC8Rr7KrLYrvkDhuCOGTrVUsxC0wB118P2bTE+d/MUvYactEyT7I0cCFsnR1FLGSkj5wjGAlt3JlBJUlg2rSkIOE93toK+onh0Z8fXeYVWsx+wKwcAIsLyav6zE9Dv/kkpNqmmBf0bGXfryj8mRONEZb8ZpNBfIw5lw2q19sNlxZqT/xtYWtJAvzOH5BH+8D1lOrAn8nIwyUI4ViutlbRQBM10l7KoUkhHju3UN04u1BVGR1UQ97Zry3wFRoHUwrUpvAjqjuzoyHxA/yBfehqUQ+fnp1nl1xqkMb4NRxjjO4Js6PI2gEqcghTMO4+Bql1aHAA7g1ww9qGChIBXKGc02t3R1U4yjxrurJo4npQODEhC54AMAqIeOr8u9O7oHt5MOZp9EysSvlgR4oujk9tdR4cR+vK+PbtNhkorqiioCaVsDqzDkBdD"
+}
