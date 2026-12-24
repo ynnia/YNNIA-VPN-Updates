@@ -1,12 +1,12 @@
 {
- "versionCode": 3,
- "versionName": "1.2",
- "notes": "الشعار صار على نفس ستاندرد كل تطبيقات YNNIA، مع قفل بيميّز الـ VPN",
+ "versionCode": 4,
+ "versionName": "1.3",
+ "notes": "شعار التطبيق من جوّا وبالويدجت صار نفس شعار الأيقونة",
  "files": {
   "arm64-v8a": {
-   "file": "YNNIA-VPN-1.2-arm64-v8a.apk",
-   "size": 22882633,
-   "sha256": "1db44ab40a8f06624121ef1feec2e7b9a09c3616a529e3da2628ee7996a56aa8"
+   "file": "YNNIA-VPN-1.3-arm64-v8a.apk",
+   "size": 22886660,
+   "sha256": "2a352704dba3e89cfc3588cb929d413ffbd1ca39a9a1eafe3e07c8ad0f78494a"
   }
  }
 }
